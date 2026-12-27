@@ -18,7 +18,7 @@ document.addEventListener('submit',function(e){
  for(var n in need){if(n==='co_mobile'){if(!/^(\+?98|0098|0)?9\d{9}$/.test(lat(g(n)).replace(/[\s-]/g,'')))er[n]='شمارهٔ موبایل را مثل ۰۹۱۲۳۴۵۶۷۸۹ بنویسید.'}else if(!g(n))er[n]=need[n]}
  if(Object.keys(er).length)return bad(f,er);
  if(k==='case')box(f,'<h2>معرفی ثبت شد</h2>'+N+'<p>این کد را نگه دارید. با همین کد و شمارهٔ موبایلتان وضعیت را می‌بینید.</p><p class="co-code" dir="ltr">CO-SAMPLE22</p><p><a class="btn" href="'+B+'track/">دیدن وضعیت</a></p>');
- else if(k==='supporter')box(f,'<h2>خوش آمدید</h2>'+N+'<p>در سایت اصلی، نام شما ثبت می‌شود و برای هماهنگی تماس می‌گیریم.</p>');
+ else if(k==='supporter')box(f,'<h2>خوش آمدید</h2>'+N+'<p>در سایت اصلی، هر عضو افتخاری کد عضویت خودش را می‌گیرد.</p><p class="co-code" dir="ltr">YR-SAMPLE22</p>');
  else box(f,'<h2>در حال بررسی</h2>'+N+'<p>در سایت اصلی، وضعیت واقعی پرونده اینجا دیده می‌شود.</p>');
 },true);
 function bad(f,er){f.querySelectorAll('.co-err,.co-alert').forEach(function(x){x.remove()});f.querySelectorAll('[aria-invalid]').forEach(function(x){x.removeAttribute('aria-invalid')});
