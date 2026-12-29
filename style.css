@@ -2,7 +2,7 @@
 Theme Name: چتر امید
 Author: Rashin Gholijani Farahani
 Description: قالب اختصاصی مؤسسه چتر امید
-Version: 0.3.0
+Version: 1.0.0
 Requires PHP: 7.4
 Text Domain: chatr-omid
 */
@@ -135,3 +135,6 @@ form:not(:has([value=other]:checked)) .co-other{display:none}.quick .co-other{wi
 .plans h2{margin-top:0}.co-lead{margin:0;font-weight:700}.co-after{margin:14px 0 0;color:var(--soft)}
 @media(max-width:600px){.plan-cards{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:auto 1fr;text-align:right;column-gap:16px;padding:16px 20px}.plan .ic{grid-row:1/3;width:44px;height:44px;margin:0}.feature{padding:22px 18px}.hand figcaption{padding:80px 20px 20px}.hand strong{font-size:1.45rem}}
 .quick-kids{display:flex;align-items:center;gap:16px;margin-top:10px;padding:14px 22px;border-radius:var(--r);background:#ffedbd;color:var(--ink);text-decoration:none;line-height:1.8;transition:background .15s}.quick-kids:hover{background:#ffe19a}.quick-kids .ic{width:40px;height:40px;flex:none}.quick-kids strong{display:block;font:700 1.4rem/1.6 var(--fun)}
+/* The open form has the colour of its own card. */
+.once{--tint:#dff1e8;--edge:#2f8a63}.monthly{--tint:#e4eef8;--edge:#3f78ad}.golden{--tint:#fff0c9;--edge:#d99a12}
+.plan[aria-expanded=true]{border-color:var(--edge)}.plans section .co-form{background:var(--tint);border:3px solid var(--edge)}.plans section{scroll-margin-top:110px}
